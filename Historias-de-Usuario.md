@@ -55,7 +55,7 @@ A continuación se presentan las principales **historias de usuario** que descri
 
 ---
 
-### HU-06 – Asistente “Jarvis”
+### HU-06 – Asistente 
 **Como** usuario nuevo  
 **Quiero** que un asistente virtual me guíe  
 **Para** entender cómo usar la app fácilmente.
