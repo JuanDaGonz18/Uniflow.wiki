@@ -1,0 +1,10 @@
+## Índice de Contenidos
+1. [Definición del Proyecto](#)
+2. [Historias de Usuario](#)
+3. [Requisitos y Funcionalidades](#)
+4. [Diseño UX/UI](#)
+5. [Arquitectura Técnica](#)
+6. [Riesgos y Mitigación](#)
+7. [Cronograma de Desarrollo](#)
+8. [Testing y Retroalimentación](#)
+9. [Presentación Final](#)
