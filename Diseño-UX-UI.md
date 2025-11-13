@@ -11,11 +11,11 @@
 
 | Elemento         | Uso sugerido                               | Código    |
 | ---------------- | ------------------------------------------ | --------- |
-| **Primario**     | Fondos principales, headers, botones clave | `#013B42` |
-| **Secundario**   | Botones secundarios, acentos visuales      | `#038981` |
-| **Fondo base**   | Fondos generales, áreas limpias            | `#EEEAEE` |
-| **Acento suave** | Tarjetas, chips, hovers                    | `#C8F4F1` |
-| **Neutro**       | Texto secundario, bordes, íconos apagados  | `#B7C6C6` |
+| **Primario**     | Fondos principales, headers, botones clave | `#051f20` |
+| **Secundario**   | Botones secundarios, acentos visuales      | `#0b2b26` |
+| **Fondo base**   | Fondos generales, áreas limpias            | `#163832` |
+| **Acento suave** | Tarjetas, chips, hovers                    | `#235347` |
+| **Neutro**       | Texto secundario, bordes, íconos apagados  | `#8eb69b` |
 
 ---
 
